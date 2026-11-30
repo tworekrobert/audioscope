@@ -1,0 +1,5 @@
+dlugosc_min,rozmiar_pliku_mb,czas_s,szybciej_niz_czas_rzeczywisty,szczyt_pamieci_mb,lufs
+1,10.1,0.46,131.0,3.5,-11.42
+10,100.9,4.32,138.8,6.5,-11.42
+30,302.8,12.88,139.8,19.6,-11.42
+60,605.6,25.89,139.0,39.2,-11.42

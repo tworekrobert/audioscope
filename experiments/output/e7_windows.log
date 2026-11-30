@@ -1,0 +1,101 @@
+
+=== U1 (149 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -10.5 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 3.5 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 3.5 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 5.5 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +4.4 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [UWAGA] Przester   Szczyt próbek -0.00 dBFS: próbki na granicy pełnej skali, możliwe obcięcie sygnału.
+  [OK   ] Mono       Korelacja nigdzie nie spada poniżej 0.
+  [INFO ] Mono       Korelacja całego nagrania 0.93, balans -0.1 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U2 (140 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -7.4 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 6.6 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 6.6 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 8.6 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +0.3 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [OK   ] Przester   Szczyt próbek -0.01 dBFS, brak próbek na 0 dBFS.
+  [OK   ] Mono       Korelacja nigdzie nie spada poniżej 0.
+  [INFO ] Mono       Korelacja całego nagrania 0.99, balans +0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U3 (191 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -9.6 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 4.4 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 4.4 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 6.4 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +0.5 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [OK   ] Przester   Szczyt próbek -0.01 dBFS, brak próbek na 0 dBFS.
+  [OK   ] Mono       Korelacja nigdzie nie spada poniżej 0.
+  [INFO ] Mono       Korelacja całego nagrania 0.98, balans -0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U4 (195 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -7.8 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 6.2 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 6.2 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 8.2 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +1.7 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [UWAGA] Przester   Szczyt próbek -0.00 dBFS: próbki na granicy pełnej skali, możliwe obcięcie sygnału.
+  [UWAGA] Mono       Korelacja poniżej 0 w: 0:02.0–0:02.4, 0:03.2–0:03.6, 0:08.8–0:09.2. W tych miejscach część dźwięku może zniknąć po zsumowaniu do mono.
+  [INFO ] Mono       Korelacja całego nagrania 0.99, balans +0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U5 (165 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -9.8 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 4.2 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 4.2 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 6.2 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +1.8 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [UWAGA] Przester   Szczyt próbek -0.00 dBFS: próbki na granicy pełnej skali, możliwe obcięcie sygnału.
+  [OK   ] Mono       Korelacja nigdzie nie spada poniżej 0.
+  [INFO ] Mono       Korelacja całego nagrania 0.99, balans +0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U6 (196 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -8.5 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 5.5 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 5.5 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 7.5 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +0.8 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [OK   ] Przester   Szczyt próbek -0.01 dBFS, brak próbek na 0 dBFS.
+  [UWAGA] Mono       Korelacja poniżej 0 w: 3:10.8–3:11.2, 3:11.6–3:12.0, 3:12.4–3:13.6, 3:15.2–3:15.6, 3:16.0–3:16.4. W tych miejscach część dźwięku może zniknąć po zsumowaniu do mono.
+  [INFO ] Mono       Korelacja całego nagrania 0.95, balans +0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U7 (178 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -8.5 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 5.5 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 5.5 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 7.5 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +1.8 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [UWAGA] Przester   Szczyt próbek -0.00 dBFS: próbki na granicy pełnej skali, możliwe obcięcie sygnału.
+  [UWAGA] Mono       Korelacja poniżej 0 w: 1:05.2–1:05.6, 2:07.6–2:08.0, 2:10.8–2:11.2, 2:14.4–2:14.8. W tych miejscach część dźwięku może zniknąć po zsumowaniu do mono.
+  [INFO ] Mono       Korelacja całego nagrania 0.99, balans +0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+=== U8 (197 s) ===
+  [INFO ] Głośność   Głośność zintegrowana: -9.9 LUFS.
+  [INFO ] Głośność   Spotify: utwór zostanie ściszony o 4.1 dB do -14 LUFS.
+  [INFO ] Głośność   YouTube (wartość orientacyjna): utwór zostanie ściszony o 4.1 dB do -14 LUFS.
+  [INFO ] Głośność   Apple Music (wartość orientacyjna): utwór zostanie ściszony o 6.1 dB do -16 LUFS.
+  [UWAGA] True peak  True peak +1.7 dBTP przekracza zalecenia: Spotify (-2 dBTP), YouTube* (-1 dBTP), Apple Music* (-1 dBTP). (* wartość orientacyjna) Szczyt powyżej 0 dBTP: przester po konwersji na analog lub po kompresji stratnej (np. Ogg Vorbis, AAC).
+  [UWAGA] Przester   Szczyt próbek -0.00 dBFS: próbki na granicy pełnej skali, możliwe obcięcie sygnału.
+  [OK   ] Mono       Korelacja nigdzie nie spada poniżej 0.
+  [INFO ] Mono       Korelacja całego nagrania 0.99, balans +0.0 dB (+ = lewy).
+  [INFO ] Widmo      Widmo nie jest oceniane automatycznie (brak normy); sprawdź je na wykresie w wybranych miejscach utworu.
+
+Podsumowanie
+             utwor     integrated_lufs      true_peak_dbtp    sample_peak_dbfs   spotify_zmiana_db       spotify_tp_ok     apple_zmiana_db  ujemna_korelacja_s               uwagi
+                U1              -10.53                4.42               -0.00                -3.5                 nie                -5.5                 0.0                   2
+                U2               -7.38                0.27               -0.01                -6.6                 nie                -8.6                 0.0                   1
+                U3               -9.60                0.45               -0.01                -4.4                 nie                -6.4                 0.0                   1
+                U4               -7.77                1.65               -0.00                -6.2                 nie                -8.2                 1.2                   3
+                U5               -9.83                1.80               -0.00                -4.2                 nie                -6.2                 0.0                   2
+                U6               -8.49                0.78               -0.01                -5.5                 nie                -7.5                 2.8                   2
+                U7               -8.50                1.82               -0.00                -5.5                 nie                -7.5                 1.6                   3
+                U8               -9.94                1.66               -0.00                -4.1                 nie                -6.1                 0.0                   2
+
+Zapisano C:\Users\uzytkownik\Documents\AudioScope\experiments\output\e7_wyniki.csv

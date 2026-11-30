@@ -1,0 +1,11 @@
+# Środowisko Pythona
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Duże pliki audio i zestaw testowy EBU (licencja tylko do testów technicznych)
+test_signals/
+*.wav
+*.flac

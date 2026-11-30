@@ -1,0 +1,32 @@
+   1  I                                                      -22.95  oczek. -23.0              odch. 0.046  tak  
+   1  M (wszystkie okna)                              -22.95…-22.95  oczek. -23.0              odch. 0.046  tak  
+   1  S (wszystkie okna)                              -22.95…-22.95  oczek. -23.0              odch. 0.046  tak  
+   2  I                                                      -32.96  oczek. -33.0              odch. 0.040  tak  
+   2  M (wszystkie okna)                              -32.96…-32.96  oczek. -33.0              odch. 0.040  tak  
+   2  S (wszystkie okna)                              -32.96…-32.96  oczek. -33.0              odch. 0.040  tak  
+   3  I                                                      -23.01  oczek. -23.0              odch. 0.014  tak  
+   4  I                                                      -23.01  oczek. -23.0              odch. 0.014  tak  
+   5  I                                                      -22.98  oczek. -23.0              odch. 0.021  tak  
+   7  I                                                      -22.99  oczek. -23.0              odch. 0.014  tak  
+   8  I                                                      -23.00  oczek. -23.0              odch. 0.002  tak  
+   6  poza zakresem: Plik seq-3341-6-5channels-16bit.wav ma 5 kanałów. Obsługiwane są tylko pliki mono i stereo.
+   9  S po 3 s                                        -22.99…-22.99  oczek. -23.0              odch. 0.014  tak  
+  10  maks. S, 20 plików                              -22.99…-22.99  oczek. -23.0              odch. 0.007  tak  
+  11  maks. S, 20 kolejnych tonów                 odch. +0.01…+0.01  oczek. -38…-19            odch. 0.007  tak  
+  12  M po 1 s                                        -22.96…-22.96  oczek. -23.0              odch. 0.040  tak  
+  13  maks. M, 20 plików                              -22.99…-22.99  oczek. -23.0              odch. 0.006  tak  
+  14  maks. M, 20 kolejnych tonów                 odch. +0.01…+0.01  oczek. -38…-19            odch. 0.006  tak  
+  15  true peak [dBTP]                                        -6.00  oczek. -6.0               odch. -0.000  tak
+  16  true peak [dBTP]                                        -5.96  oczek. -6.0               odch. +0.044  tak
+  17  true peak [dBTP]                                        -6.30  oczek. -6.0               odch. -0.295  tak
+  18  true peak [dBTP]                                        -6.01  oczek. -6.0               odch. -0.007  tak
+  19  true peak [dBTP]                                         3.05  oczek. 3.0                odch. +0.054  tak
+  20  true peak [dBTP]                                        -0.13  oczek. 0.0                odch. -0.130  tak
+  21  true peak [dBTP]                                        -0.08  oczek. 0.0                odch. -0.079  tak
+  22  true peak [dBTP]                                        -0.20  oczek. 0.0                odch. -0.204  tak
+  23  true peak [dBTP]                                        -0.08  oczek. 0.0                odch. -0.079  tak
+
+Test 13, maks. M dla kolejnych plików: -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99 -22.99
+Test 14, odchyłki: +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01 +0.01
+
+Zapisano C:\Users\uzytkownik\Documents\AudioScope\experiments\output\e1_wyniki.csv

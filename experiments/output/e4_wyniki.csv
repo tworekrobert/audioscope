@@ -1,0 +1,13 @@
+plik,audioscope_lufs,ffmpeg_lufs,roznica_lu,w_tolerancji,audioscope_dbtp,ffmpeg_dbtp,roznica_tp_db,tp_w_tolerancji
+01_szum_rozowy_48k.wav,-19.127,-19.132,+0.005,True,-5.903,-5.815,-0.088,True
+02_szum_bialy_48k.wav,-19.872,-19.877,+0.005,True,-11.030,-11.026,-0.004,True
+03_bit_48k.wav,-16.788,-16.793,+0.005,True,-3.217,-3.236,+0.018,True
+04_bit_44k.wav,-16.784,-16.789,+0.005,True,-3.217,-3.236,+0.018,True
+05_utwor_z_intro_48k.wav,-17.089,-17.094,+0.005,True,-3.217,-3.236,+0.018,True
+06_utwor_z_intro_44k.wav,-17.087,-17.091,+0.004,True,-3.217,-3.236,+0.018,True
+07_rozne_kanaly_48k.wav,-16.555,-16.560,+0.005,True,-7.012,-6.955,-0.057,True
+08_sweep_48k.wav,-9.510,-9.515,+0.005,True,-10.236,-10.458,+0.222,True
+09_szum_rozowy_96k.wav,-18.585,-18.590,+0.005,True,-5.708,-5.697,-0.012,True
+10_sam_bas_44k.wav,-11.361,-11.370,+0.009,True,-6.007,-6.021,+0.014,True
+11_sinus_mono_48k.wav,-26.004,-26.010,+0.006,True,-22.993,-22.975,-0.018,True
+12_szum_rozowy_mono_48k.wav,-21.272,-21.277,+0.005,True,-6.074,-6.073,-0.001,True

@@ -1,0 +1,12 @@
+Plik                                      I nasze   ffmpeg   różn.   TP nasze  ffmpeg  różn.  Wynik
+U1.wav                        -10.527  -10.532  +0.005       4.42    4.67  -0.24  OK
+U2.wav                       -7.379   -7.384  +0.005       0.27    0.41  -0.13  OK
+U3.wav                      -9.595   -9.600  +0.005       0.45    0.52  -0.07  OK
+U4.wav                          -7.768   -7.773  +0.005       1.65    1.88  -0.23  OK
+U5.wav                         -9.834   -9.840  +0.006       1.80    1.96  -0.16  OK
+U6.wav       -8.486   -8.491  +0.005       0.78    0.90  -0.12  OK
+U7.wav                       -8.496   -8.500  +0.004       1.82    2.05  -0.23  OK
+U8.wav                      -9.935   -9.940  +0.005       1.66    1.92  -0.25  OK
+
+Plików: 8; głośność: średnia różnica 0.005 LU, największa 0.006 LU
+True peak: średnia różnica 0.179 dB, największa 0.254 dB

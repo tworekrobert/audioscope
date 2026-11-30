@@ -1,0 +1,16 @@
+Plik                                      I nasze   ffmpeg   różn.   TP nasze  ffmpeg  różn.  Wynik
+01_szum_rozowy_48k.wav                    -19.127  -19.132  +0.005      -5.90   -5.81  -0.09  OK
+02_szum_bialy_48k.wav                     -19.872  -19.877  +0.005     -11.03  -11.03  -0.00  OK
+03_bit_48k.wav                            -16.788  -16.793  +0.005      -3.22   -3.24  +0.02  OK
+04_bit_44k.wav                            -16.784  -16.789  +0.005      -3.22   -3.24  +0.02  OK
+05_utwor_z_intro_48k.wav                  -17.089  -17.094  +0.005      -3.22   -3.24  +0.02  OK
+06_utwor_z_intro_44k.wav                  -17.087  -17.091  +0.004      -3.22   -3.24  +0.02  OK
+07_rozne_kanaly_48k.wav                   -16.555  -16.560  +0.005      -7.01   -6.96  -0.06  OK
+08_sweep_48k.wav                           -9.510   -9.515  +0.005     -10.24  -10.46  +0.22  OK
+09_szum_rozowy_96k.wav                    -18.585  -18.590  +0.005      -5.71   -5.70  -0.01  OK
+10_sam_bas_44k.wav                        -11.361  -11.370  +0.009      -6.01   -6.02  +0.01  OK
+11_sinus_mono_48k.wav                     -26.004  -26.010  +0.006     -22.99  -22.97  -0.02  OK
+12_szum_rozowy_mono_48k.wav               -21.272  -21.277  +0.005      -6.07   -6.07  -0.00  OK
+
+Plików: 12; głośność: średnia różnica 0.005 LU, największa 0.009 LU
+True peak: średnia różnica 0.041 dB, największa 0.222 dB

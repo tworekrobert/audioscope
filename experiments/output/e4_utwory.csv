@@ -1,0 +1,9 @@
+plik,audioscope_lufs,ffmpeg_lufs,roznica_lu,w_tolerancji,audioscope_dbtp,ffmpeg_dbtp,roznica_tp_db,tp_w_tolerancji
+U1.wav,-10.527,-10.532,+0.005,True,4.422,4.665,-0.243,True
+U2.wav,-7.379,-7.384,+0.005,True,0.273,0.407,-0.134,True
+U3.wav,-9.595,-9.600,+0.005,True,0.455,0.522,-0.068,True
+U4.wav,-7.768,-7.773,+0.005,True,1.654,1.882,-0.229,True
+U5.wav,-9.834,-9.840,+0.006,True,1.803,1.959,-0.156,True
+U6.wav,-8.486,-8.491,+0.005,True,0.779,0.899,-0.120,True
+U7.wav,-8.496,-8.500,+0.004,True,1.817,2.049,-0.231,True
+U8.wav,-9.935,-9.940,+0.005,True,1.663,1.917,-0.254,True

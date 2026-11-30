@@ -1,0 +1,9 @@
+plik,audioscope_lufs,ffmpeg_lufs,roznica_lu,w_tolerancji
+U1.wav,-10.527,-10.532,+0.005,True
+U2.wav,-7.379,-7.384,+0.005,True
+U3.wav,-9.595,-9.600,+0.005,True
+U4.wav,-7.768,-7.773,+0.005,True
+U5.wav,-9.834,-9.840,+0.006,True
+U6.wav,-8.486,-8.491,+0.005,True
+U7.wav,-8.496,-8.500,+0.004,True
+U8.wav,-9.935,-9.940,+0.005,True

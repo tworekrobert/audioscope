@@ -1,0 +1,9 @@
+utwor,dlugosc_s,integrated_lufs,true_peak_dbtp,sample_peak_dbfs,spotify_zmiana_db,spotify_tp_ok,youtube_zmiana_db,youtube_tp_ok,apple_zmiana_db,apple_tp_ok,ujemna_korelacja_s,ujemna_korelacja_fragmenty,korelacja,uwagi
+U1,148.8,-10.53,4.42,-0.00,-3.5,nie,-3.5,nie,-5.5,nie,0.0,0,0.93,2
+U2,140.5,-7.38,0.27,-0.01,-6.6,nie,-6.6,nie,-8.6,nie,0.0,0,0.99,1
+U3,190.7,-9.60,0.45,-0.01,-4.4,nie,-4.4,nie,-6.4,nie,0.0,0,0.98,1
+U4,194.9,-7.77,1.65,-0.00,-6.2,nie,-6.2,nie,-8.2,nie,1.2,3,0.99,3
+U5,165.2,-9.83,1.80,-0.00,-4.2,nie,-4.2,nie,-6.2,nie,0.0,0,0.99,2
+U6,196.4,-8.49,0.78,-0.01,-5.5,nie,-5.5,nie,-7.5,nie,2.8,5,0.95,2
+U7,177.7,-8.50,1.82,-0.00,-5.5,nie,-5.5,nie,-7.5,nie,1.6,4,0.99,3
+U8,196.8,-9.94,1.66,-0.00,-4.1,nie,-4.1,nie,-6.1,nie,0.0,0,0.99,2
